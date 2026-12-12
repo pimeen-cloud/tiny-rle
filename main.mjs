@@ -1,2 +1,2 @@
-import f from'fs';for(let s=(f.readFileSync(0)+'').split`
-`,i=0;i++<s[0];)console.log(s[i].replace(/(.)\1*/g,(m,c)=>m.length+c))
+import f from'fs';
+console.log(f.readFileSync(0,'utf8').replace(/.*\n/,'').trim().replace(/(.)\1*/g,m=>m.length+m[0]))
